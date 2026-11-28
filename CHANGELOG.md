@@ -31,6 +31,7 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ### Fixed
 
+- Pin browser-installing CI jobs to Ubuntu 24.04 so `ubuntu-latest` upgrades cannot break Playwright 1.59.1 installation.
 - Preserve readable project-card title contrast while hovering the current demo galleries.
 
 - Keep captured portfolio content visible in prerendered HTML when JavaScript is disabled, and omit the duplicate fallback summary after a successful prerender.
@@ -44,6 +45,7 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ### Security
 
+- Update development dependencies `fast-uri` to 3.1.9, `qs` to 6.16.2, and `serialize-javascript` to 7.1.4.
 - Update the transitive `source-map-js` dependency to 1.2.2 to resolve GHSA-68fv-2mgg-jv7q and restore the production dependency audit gate.
 
 ### Documentation
