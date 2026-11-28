@@ -45,6 +45,8 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ### Security
 
+- Raise the `basic-ftp` override to 6.2.6 without upgrading unrelated development tools.
+
 - Update development dependencies `fast-uri` to 3.1.9, `qs` to 6.16.2, and `serialize-javascript` to 7.1.4.
 - Update the transitive `source-map-js` dependency to 1.2.2 to resolve GHSA-68fv-2mgg-jv7q and restore the production dependency audit gate.
 
