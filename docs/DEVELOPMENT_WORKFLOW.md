@@ -17,6 +17,13 @@ Keep exact identifiers, commands, limits, and dated evidence intact. This is not
 - [`CHANGELOG.md`](../CHANGELOG.md)
 - [`RELEASE.md`](../RELEASE.md)
 
+## CI browser runner
+
+Functional browser tests, Lighthouse, and bundle checks use `ubuntu-24.04`.
+Their Playwright 1.59.1 browser installer does not support Ubuntu 26.04.
+Keep these jobs pinned until the browser version and runner support are updated together.
+Visual tests keep the matching Playwright Docker image described in [Visual Regression](VISUAL_REGRESSION.md).
+
 ## Git Hooks
 
 Husky is enabled through the `prepare` script in `package.json`.

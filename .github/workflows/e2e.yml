@@ -28,7 +28,8 @@ jobs:
           - project: webkit
             browser: webkit
             label: WebKit
-    runs-on: ubuntu-latest
+    # Playwright 1.59.1 supports Ubuntu 24.04; avoid ubuntu-latest OS upgrades.
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
 
     env:

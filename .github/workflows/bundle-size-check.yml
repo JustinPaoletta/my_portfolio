@@ -14,7 +14,8 @@ permissions:
 jobs:
   bundle-size:
     name: Check Bundle Size
-    runs-on: ubuntu-latest
+    # Playwright 1.59.1 supports Ubuntu 24.04; avoid ubuntu-latest OS upgrades.
+    runs-on: ubuntu-24.04
 
     # Define env vars at job level so all steps inherit them
     env:
